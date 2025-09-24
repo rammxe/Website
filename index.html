@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/jquery-ui.min.js"></script>
+    <script src="js/jquery.transform2d.js"></script>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/custom.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Swiper CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"
+    />
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  </head>
+
+  <body>
+    <!--메뉴-->
+    <header>
+      <div class="wrap">
+        <ul class="left">
+          <li>
+            <a href="#">SHOP <i class="fa-solid fa-chevron-down"></i></a>
+          </li>
+          <li>
+            <a href="#">STORY<i class="fa-solid fa-chevron-down"></i></a>
+          </li>
+          <li>
+            <a href="#">FUNITURE<i class="fa-solid fa-chevron-down"></i></a>
+          </li>
+        </ul>
+        <div class="logo"><img src="img/logo (2).png" /></div>
+
+        <ul class="right">
+          <li class="co">
+            <a href="#">COMMUNITY <i class="fa-solid fa-chevron-down"></i></a>
+          </li>
+          <li><a href="#">LOGIN</a></li>
+          <li><a href="#">CART</a></li>
+          <li>
+            <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <!--container-->
+    <div id="container">
+      <!--visual-->
+      <section id="con01">
+        <ul class="panel">
+          <li class="panel01"></li>
+          <li class="panel02"></li>
+          <li class="panel03"></li>
+        </ul>
+      </section>
+
+      <!--con02-->
+      <section id="con02">
+        <div>
+          <h2>"WE CELEBRATE OUR EVERYDAY LIFE."</h2>
+          <p>
+            사람과 환경을 위한 지속가능한 일상을 고민하고, 좋은 품질의 제품을
+            합리적인 가격에 공급합니다.
+          </p>
+        </div>
+        <ul>
+          <li><img src="img/sofa.png" /> SOFA</li>
+          <li>
+            <img src="img/ed1eba5a12975c9df88d6f2ea24237c9.png" /> TABLE/DESK
+          </li>
+
+          <li>
+            <img src="img/30399db0dbf61ef13bf3bbf2f8db8434.png" />STORAGE/HANGER
+          </li>
+        </ul>
+      </section>
+
+      <!--con03-->
+      <section id="con03">
+        <h2>FUNITURE</h2>
+        <div class="furniture-content">
+          <!-- top 영역: 메뉴 + 이미지1 + 이미지2 -->
+          <div class="top">
+            <!-- 메뉴 -->
+            <div class="furniture-menu">
+              <p class="on">SOFA</p>
+              <p>TABLE</p>
+              <p>CHAIR</p>
+              <p>LIGHTING</p>
+            </div>
+
+            <!-- 이미지 영역 -->
+            <div class="furniture-visuals">
+              <div class="furniture-panel active">
+                <img src="img/main_furniture_banner_sofa (1).jpg" alt="sofa1" />
+                <img src="img/main_furniture_banner_sofa (2).jpg" alt="sofa2" />
+              </div>
+              <div class="furniture-panel">
+                <img
+                  src="img/main_furniture_banner_table (1).jpg"
+                  alt="table1"
+                />
+                <img
+                  src="img/main_furniture_banner_table (2).jpg"
+                  alt="table2"
+                />
+              </div>
+              <div class="furniture-panel">
+                <img
+                  src="img/main_furniture_banner_chair (1).jpg"
+                  alt="chair1"
+                />
+                <img
+                  src="img/main_furniture_banner_chair (2).jpg"
+                  alt="chair2"
+                />
+              </div>
+              <div class="furniture-panel">
+                <img
+                  src="img/main_furniture_banner_lighting (1).jpg"
+                  alt="light1"
+                />
+                <img
+                  src="img/main_furniture_banner_ACC (2)-2.jpg"
+                  alt="light2"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- bottom 영역: 이미지3 + 설명 -->
+          <div class="bottom">
+            <div class="furniture-panel active">
+              <img src="img/main_furniture_banner_sofa(3).jpg" alt="sofa3" />
+              <div class="desc">
+                <h4>SOFA</h4>
+                <p>
+                  나만의 취향을 담은 공간을 연출할 수 있는 다양한 소파를
+                  만나보세요
+                </p>
+              </div>
+            </div>
+            <div class="furniture-panel">
+              <img
+                src="img/main_furniture_banner_table (3)-1.jpg"
+                alt="table3"
+              />
+              <div class="desc">
+                <h4>TABLE</h4>
+                <p>감성적인 디자인과 실용성을 갖춘 테이블을 만나보세요</p>
+              </div>
+            </div>
+            <div class="furniture-panel">
+              <img src="img/main_furniture_banner_chair (3).jpg" alt="chair3" />
+              <div class="desc">
+                <h4>CHAIR</h4>
+                <p>
+                  공간의 포인트를 주고 싶다면 플랫포인트의 체어 시리즈와
+                  함께하세요.
+                </p>
+              </div>
+            </div>
+            <div class="furniture-panel">
+              <img
+                src="img/main_furniture_banner_lighting (3).jpg"
+                alt="light3"
+              />
+              <div class="desc">
+                <h4>LIGHTING</h4>
+                <p>
+                  공간을 물들이는 빛의 온도, 플랫포인트 감성을 빛으로 담아
+                  전합니다.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--con04-->
+      <section id="con04">
+        <h2>INSTAGRAM</h2>
+        <p class="em">@rammxe_furniture</p>
+        <!-- con04영역: 이미지 -->
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="img/48b4e798ca3fd38a3c18c8c3dfe97823.jpg" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/ac46a6f1b79d9e9e3ebdce9235954559.jpg" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/e29c10a25ec78fb701efa5757868a794.jpg" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/902a260fce6a166acfe7c22dfffd1b8f.jpg" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/b89931623219c903.webp" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/re.png" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/0903c00288ee6104.webp" />
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+        <p class="con">Follow us now</p>
+      </section>
+
+      <ul id="navi">
+        <li class="on"><span>SHOP</span></li>
+        <li><span>STORY</span></li>
+        <li><span>FUNITURE</span></li>
+        <li><span>COMMUNITY</span></li>
+      </ul>
+    </div>
+  </body>
+</html>
